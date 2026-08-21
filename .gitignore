@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+
+# Python bytecode cache
+__pycache__/
+*.pyc
+
+# Environment variables / secrets
+.env
+
+# OS clutter
+.DS_Store
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
